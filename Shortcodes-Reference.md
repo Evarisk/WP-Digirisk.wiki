@@ -1,4 +1,4 @@
 ## Shortcode Reference
 
-* [digi_navigation] Le menu de navigation
-* [digi_content] Le contenu principale de l'application
+* [digi_navigation] Args: 0, Le menu de navigation
+* [digi_content] Args: 0, Le contenu principale de l'application
