@@ -1,4 +1,4 @@
-## Action and Filter Hook Reference
+## Action and Filter Hooks Reference
 
 | Name                                   | Type   | Args | File                                               |
 | -------------------------------------- | ------ | ---- | -------------------------------------------------- |
