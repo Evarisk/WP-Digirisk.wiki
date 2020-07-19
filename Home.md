@@ -1,5 +1,4 @@
+* [Le site officiel DigiRisk](https://www.digirisk.com)
 * [Le dépôt officiel sur WordPress](https://fr.wordpress.org/plugins/digirisk)
-* [Documentation](https://www.evarisk.com/document-unique-logiciel/documentation)
+* [La documentation](https://www.evarisk.com/document-unique-logiciel/documentation)
 * [Le site de démonstration](http://demo.digirisk.com)
-* [Hooks Reference](https://github.com/Evarisk/Digirisk/wiki/Hooks-Reference)
-* [Shortcodes Reference](https://github.com/Evarisk/Digirisk/wiki/Shortcodes-Reference)
